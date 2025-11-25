@@ -1,2 +1,2 @@
 # GenNews
-Aplicación web para visualización de noticias enriquecidas
+ENRICHED NEWS PLATFORM USING LLM
